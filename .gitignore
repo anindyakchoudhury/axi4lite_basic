@@ -1,0 +1,90 @@
+# Simulation Working Directories
+work/
+**/work/
+work.*/
+
+# Modelsim/QuestaSim Specific
+*.wlf
+transcript
+vsim.dbg
+modelsim.ini
+*.log
+
+# Compilation Artifacts
+*.o
+*.obj
+*.exe
+*.out
+
+# Wave Dump Files
+*.vcd
+*.wif
+*.vpo
+*.vpd
+
+# Temporary Files
+*.bak
+*~
+.*.swp
+.*.swo
+
+# Build Artifacts
+*.cache
+*.tmp
+*.temp
+
+# Coverage and Profiling
+*.coverage
+*.profraw
+*.profdata
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Xilinx/Vivado Specific
+*.jou
+*.rpt
+*.html
+*.bit
+
+# Synopsys/VCS Specific
+simv
+simv.daidir/
+csrc/
+ucli.key
+
+# Intel Quartus Specific
+db/
+incremental_db/
+output_files/
+
+# Lattice iCEcube2 Specific
+*.lpf
+impl_*/
+
+# Simulation Results and Logs
+sim_*/
+log/
+logs/
+
+# Synthesis Intermediate Files
+*.qip
+*.qsys
+*.sopcinfo
+
+# Project Specific Temporary Directories
+temp/
+tmp/
+
+# Backup Configuration Files
+*.bak*
+
+# User-Specific Settings (IDE/Editor)
+*.user
+*.userprefs
+
+# System and Environment Specific Files
+.project
+.cproject
+.settings/
